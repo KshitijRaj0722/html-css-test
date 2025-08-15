@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Form</title>
+    <style>
+        /* Previous styles remain the same */
+        /* Add these new styles for radio buttons */
+        .radio-group {
+            margin: 15px 0;
+        }
+        
+        .radio-options {
+            display: flex;
+            gap: 20px;
+            margin-top: 8px;
+        }
+        
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        input[type="radio"] {
+            width: 18px;
+            height: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Contact Us</h1>
+        <form class="contact-form" action="#" method="POST">
+            <!-- Previous form fields remain the same -->
+            
+            <!-- Add this new radio button group -->
+            <div class="form-group radio-group">
+                <label class="required-field">Employee Type</label>
+                <div class="radio-options">
+                    <label class="radio-option">
+                        <input type="radio" name="employeeType" value="salaried" required>
+                        Salaried
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="employeeType" value="ownBusiness" required>
+                        Own Business
+                    </label>
+                </div>
+                <div class="error-message" id="employeeType-error">Please select your employment type</div>
+            </div>
+            
+            <!-- Rest of the form remains the same -->
+            
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </div>
+
+    <script>
+        // Update the validation to include the radio buttons
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            let isValid = true;
+            
+            // Previous validation remains the same
+            
+            // Validate Employee Type
+            const employeeType = document.querySelector('input[name="employeeType"]:checked');
+            if (!employeeType) {
+                document.getElementById('employeeType-error').style.display = 'block';
+                isValid = false;
+            } else {
+                document.getElementById('employeeType-error').style.display = 'none';
+            }
+            
+            if (!isValid) {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+</html>

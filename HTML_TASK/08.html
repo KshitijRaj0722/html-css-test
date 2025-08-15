@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Registration Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #0066cc;
+            color: white;
+            text-align: left;
+            padding: 12px;
+            font-size: 18px;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            vertical-align: top;
+        }
+        .section-header {
+            background-color: #f0f0f0;
+            font-weight: bold;
+            padding: 8px;
+        }
+        .required:after {
+            content: " *";
+            color: red;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+        .radio-group {
+            display: flex;
+            gap: 20px;
+        }
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .submit-btn {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .submit-btn:hover {
+            background-color: #0055aa;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th colspan="2">Membership Registration</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Personal Information Section -->
+            <tr>
+                <td colspan="2" class="section-header">Personal Information</td>
+            </tr>
+            <tr>
+                <td width="50%">
+                    <label for="firstName" class="required">First Name</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </td>
+                <td width="50%">
+                    <label for="lastName" class="required">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="email" class="required">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </td>
+                <td>
+                    <label for="phone" class="required">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="dob" class="required">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required>
+                </td>
+                <td>
+                    <label class="required">Gender</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="male" name="gender" value="male" required>
+                            <label for="male">Male</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Female</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="other" name="gender" value="other">
+                            <label for="other">Other</label>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+            
+            <!-- Address Information Section -->
+            <tr>
+                <td colspan="2" class="section-header">Address Information</td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <label for="address1" class="required">Address Line 1</label>
+                    <input type="text" id="address1" name="address1" required>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <label for="address2">Address Line 2</label>
+                    <input type="text" id="address2" name="address2">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="city" class="required">City</label>
+                    <input type="text" id="city" name="city" required>
+                </td>
+                <td>
+                    <label for="state" class="required">State</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="CA">California</option>
+                        <option value="NY">New York</option>
+                        <option value="TX">Texas</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="zip" class="required">ZIP Code</label>
+                    <input type="text" id="zip" name="zip" required>
+                </td>
+                <td></td>
+            </tr>
+            
+            <!-- Membership Details Section -->
+            <tr>
+                <td colspan="2" class="section-header">Membership Details</td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="membershipType" class="required">Membership Type</label>
+                    <select id="membershipType" name="membershipType" required>
+                        <option value="">Select Type</option>
+                        <option value="individual">Individual</option>
+                        <option value="family">Family</option>
+                        <option value="student">Student</option>
+                        <option value="senior">Senior</option>
+                    </select>
+                </td>
+                <td>
+                    <label for="startDate" class="required">Start Date</label>
+                    <input type="date" id="startDate" name="startDate" required>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <label>Additional Options</label>
+                    <div style="display: flex; gap: 20px;">
+                        <div style="display: flex; align-items: center;">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter" style="margin-left: 5px;">Subscribe to Newsletter</label>
+                        </div>
+                        <div style="display: flex; align-items: center;">
+                            <input type="checkbox" id="events" name="events">
+                            <label for="events" style="margin-left: 5px;">Receive Event Notifications</label>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <label for="comments">Additional Comments</label>
+                    <textarea id="comments" name="comments"></textarea>
+                </td>
+            </tr>
+            
+            <!-- Terms and Submit -->
+            <tr>
+                <td colspan="2" style="padding: 15px; text-align: center;">
+                    <div style="margin-bottom: 15px; display: flex; justify-content: center; align-items: center;">
+                        <input type="checkbox" id="agree" name="agree" required style="width: auto; margin-right: 10px;">
+                        <label for="agree" class="required">I agree to the terms and conditions</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Registration</button>
+                    <p style="font-size: 12px; color: #666; margin-top: 10px;">
+                        By submitting this form, you agree to our privacy policy and terms of service.
+                    </p>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

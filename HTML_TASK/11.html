@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All HTML Input Types</title>
+</head>
+<body>
+    <h1>HTML Input Elements Demo</h1>
+    
+    <form>
+        <!-- Basic Text Input -->
+        <fieldset>
+            <legend>Text Inputs</legend>
+            <p>
+                <label for="text">Text Input:</label>
+                <input type="text" id="text" name="text" placeholder="Enter text">
+            </p>
+            
+            <p>
+                <label for="password">Password Input:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password">
+            </p>
+            
+            <p>
+                <label for="email">Email Input:</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com">
+            </p>
+            
+            <p>
+                <label for="tel">Telephone Input:</label>
+                <input type="tel" id="tel" name="tel" placeholder="123-456-7890">
+            </p>
+            
+            <p>
+                <label for="url">URL Input:</label>
+                <input type="url" id="url" name="url" placeholder="https://example.com">
+            </p>
+            
+            <p>
+                <label for="search">Search Input:</label>
+                <input type="search" id="search" name="search" placeholder="Search...">
+            </p>
+        </fieldset>
+
+        <!-- Numeric Inputs -->
+        <fieldset>
+            <legend>Numeric Inputs</legend>
+            <p>
+                <label for="number">Number Input:</label>
+                <input type="number" id="number" name="number" min="0" max="100" step="1">
+            </p>
+            
+            <p>
+                <label for="range">Range Input:</label>
+                <input type="range" id="range" name="range" min="0" max="100" value="50">
+                <output for="range">50</output>
+            </p>
+        </fieldset>
+
+        <!-- Date/Time Inputs -->
+        <fieldset>
+            <legend>Date & Time Inputs</legend>
+            <p>
+                <label for="date">Date Input:</label>
+                <input type="date" id="date" name="date">
+            </p>
+            
+            <p>
+                <label for="time">Time Input:</label>
+                <input type="time" id="time" name="time">
+            </p>
+            
+            <p>
+                <label for="datetime-local">Local DateTime Input:</label>
+                <input type="datetime-local" id="datetime-local" name="datetime-local">
+            </p>
+            
+            <p>
+                <label for="month">Month Input:</label>
+                <input type="month" id="month" name="month">
+            </p>
+            
+            <p>
+                <label for="week">Week Input:</label>
+                <input type="week" id="week" name="week">
+            </p>
+        </fieldset>
+
+        <!-- Selection Inputs -->
+        <fieldset>
+            <legend>Selection Inputs</legend>
+            <p>
+                <label for="color">Color Input:</label>
+                <input type="color" id="color" name="color" value="#ff0000">
+            </p>
+            
+            <p>
+                <label for="file">File Input:</label>
+                <input type="file" id="file" name="file">
+            </p>
+            
+            <p>
+                <label for="file-multiple">Multiple Files Input:</label>
+                <input type="file" id="file-multiple" name="file-multiple" multiple>
+            </p>
+        </fieldset>
+
+        <!-- Choice Inputs -->
+        <fieldset>
+            <legend>Choice Inputs</legend>
+            <p>
+                <label>Checkboxes:</label><br>
+                <input type="checkbox" id="checkbox1" name="checkbox" value="option1" checked>
+                <label for="checkbox1">Option 1</label><br>
+                
+                <input type="checkbox" id="checkbox2" name="checkbox" value="option2">
+                <label for="checkbox2">Option 2</label><br>
+                
+                <input type="checkbox" id="checkbox3" name="checkbox" value="option3">
+                <label for="checkbox3">Option 3</label>
+            </p>
+            
+            <p>
+                <label>Radio Buttons:</label><br>
+                <input type="radio" id="radio1" name="radio" value="option1" checked>
+                <label for="radio1">Option A</label><br>
+                
+                <input type="radio" id="radio2" name="radio" value="option2">
+                <label for="radio2">Option B</label><br>
+                
+                <input type="radio" id="radio3" name="radio" value="option3">
+                <label for="radio3">Option C</label>
+            </p>
+            
+            <p>
+                <label for="select">Select Dropdown:</label>
+                <select id="select" name="select">
+                    <option value="">--Please choose an option--</option>
+                    <option value="1">Option 1</option>
+                    <option value="2" selected>Option 2</option>
+                    <option value="3">Option 3</option>
+                </select>
+            </p>
+            
+            <p>
+                <label for="select-multiple">Multiple Select:</label>
+                <select id="select-multiple" name="select-multiple" multiple size="3">
+                    <option value="1">Item 1</option>
+                    <option value="2" selected>Item 2</option>
+                    <option value="3" selected>Item 3</option>
+                    <option value="4">Item 4</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <!-- Other Inputs -->
+        <fieldset>
+            <legend>Other Inputs</legend>
+            <p>
+                <label for="hidden">Hidden Input:</label>
+                <input type="hidden" id="hidden" name="hidden" value="secret-value">
+                (Invisible in the browser)
+            </p>
+            
+            <p>
+                <label for="textarea">Textarea:</label><br>
+                <textarea id="textarea" name="textarea" rows="4" cols="50">Default text here...</textarea>
+            </p>
+        </fieldset>
+
+        <!-- Buttons -->
+        <fieldset>
+            <legend>Buttons</legend>
+            <p>
+                <input type="submit" value="Submit Button">
+                <input type="reset" value="Reset Button">
+                <input type="button" value="Regular Button">
+                <button type="button">Button Element</button>
+            </p>
+            
+            <p>
+                <label for="image">Image Button:</label>
+                <input type="image" id="image" src="https://via.placeholder.com/100x50" alt="Submit" width="100" height="50">
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
